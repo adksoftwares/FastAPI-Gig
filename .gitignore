@@ -1,0 +1,19 @@
+# Python Compiled Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables & Cache
+.env
+.env.local
+.venv/
+env/
+venv/
+ENV/
+
+# OS Files & IDEs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
